@@ -1,0 +1,6 @@
+[submodule "household-management-service"]
+	path = household-management-service
+	url = https://github.com/NullTrisp/household-management-service.git
+[submodule "household-management-client"]
+	path = household-management-client
+	url = https://github.com/NullTrisp/household-management-client.git
